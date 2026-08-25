@@ -40,7 +40,7 @@
 - 📚 **[Book Data Analysis & Visualization](https://github.com/gpscorreia/Analise-e-Visualizacao-de-Dados-de-Livros)** — A Streamlit application to explore bestselling books and customer reviews through interactive dashboards.
 
 ---
-
+<!--
 ### 📈 GitHub Stats
 
 <p align="center">
@@ -50,8 +50,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gpscorreia" alt="GitHub Streak" />
 </p>
-
----
+-->
 
 <p align="center">
   <i>Open to backend and software engineering opportunities 🚀</i>
